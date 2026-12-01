@@ -7,4 +7,4 @@ args = parser.parse_args()
 if args.group_only:
     print("F3")
 else:
-    print("Сиргі, група F3")
+    print("Привіт! Мене звати Артем Сиргі, я з групи F3.")
